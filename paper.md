@@ -106,7 +106,7 @@ While the lower bound $\liminf_{q\downarrow 0}(1-v(1-q))/\sqrt{2q} \ge 1$ is acc
 - *Discrete Hammersley processes and Burke's theorem:* Seppäläinen [Sep97, Sep98], Ferrari and Martin [FM06], and Basdevant, Enriquez, Gerin, and Gouéré [BEEG16] constructed stationary discrete Hammersley lines with product Bernoulli/Geometric invariant measures for vertex-weighted models. Our Section 5 adapts Model 1 of [BEEG16] into an anisotropic edge-covering flow on rectangular subgrids.
 - *Low-density directed LPP:* Martin [Mar04] and Bodineau and Martin [BM05] established universal small-density asymptotics for directed LPP shape functions governed by mean and variance.
 
-**Formal verification and code availability.** The complete proofs of Theorems 1.1–1.2 and Corollary 1.3 (Sections 1–5) have been formally verified in Lean 4.36.0 with Mathlib (zero `sorry`s and zero unapproved axioms); see Acknowledgments for full verification details, AI-assistance attribution, and the public repository link (`[TODO: GitHub repository URL]`).
+**Formal verification and code availability.** The complete proofs of Theorems 1.1–1.2 and Corollary 1.3 (Sections 1–5) have been formally verified in Lean 4.36.0 with Mathlib (zero `sorry`s and zero unapproved axioms); see Acknowledgments for full verification details, AI-assistance attribution, and the public repository link (`https://github.com/JianruiZhang/oriented-percolation-flows`).
 
 ---
 
