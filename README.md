@@ -1,7 +1,7 @@
 # High-Density Oriented Percolation Flows and the Discrete Hammersley Process
 
 **Author:** Jianrui Zhang  
-**Preprint:** arXiv:[TODO: arXiv ID] (`math.PR`)  
+**Preprint:** arXiv:2612.20385 (`math.PR`)  
 **License:** MIT
 
 This repository accompanies the manuscript *"High-Density Oriented Percolation Flows and the Discrete Hammersley Process"* (`paper.md`), which resolves the 2004 Aldous–Lenderman conjecture on maximum edge-disjoint flows in high-density oriented bond percolation on the square lattice. It contains the complete, `sorry`-free **Lean 4.36.0** formalization of the main theorems (`lean_proof/`) and the exact Python simulation suite (`simulations/`).
