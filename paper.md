@@ -1149,7 +1149,9 @@ The author is deeply grateful to their parents for constant support and encourag
 
 **Formal verification and code availability.** The complete proofs of Theorems 1.1–1.2 and Corollary 1.3 (Sections 1–5) have been formally verified in **Lean 4.36.0** (with Mathlib), with zero `sorry`s and zero unapproved axioms: `theorem_1_2` (the entire exponential upper-tail concentration bound) depends only on Lean's three standard axioms `[propext, Classical.choice, Quot.sound]`, while `theorem_1_1` and `corollary_1_3` additionally depend only on a single explicitly declared classical axiom for the Vershik–Kerov / Aldous–Diaconis limit $\lim_{m\to\infty}\mathbb{E}[L_{\mathrm{Pois}}(m)]/m = 2$ [VK77, AD95]. The Lean 4 formalization and Python simulation code are publicly available at `[TODO: GitHub repository URL]`.
 
-**AI assistance.** Numerical simulations and the lower bound were developed with **Hy4 Flash** and **DeepSeek V4.1 Flash 1017**, while the upper bound, manuscript preparation, and Lean 4 formalization were developed with **Gemini 4 Hydrogen** and **Gemini 4 Neon**.
+**AI assistance.** Numerical simulations and the lower bound were developed with **Hy4 Flash** and **DeepSeek V4.1 Flash 1017**, while the upper bound, manuscript preparation, and Lean 4 formalization were developed with **Gemini 4 Hydrogen** and **Gemini 4 Neon**. 
+
+This manuscript was developed with substantial AI assistance and is accordingly released as an open preprint and formal artifact, with no plans for traditional journal submission.
 
 **Disclaimer.** This work was conducted independently by the author in a personal capacity, without the use of employer resources, and does not represent the views, sponsorship, or endorsement of Jiangsu Hengrui Pharmaceuticals Co., Ltd.
 
